@@ -1,0 +1,12 @@
+{
+  "name": "checkoff",
+  "description": "CheckOff: checklists you and your AI agents share",
+  "owner": { "name": "CheckOff" },
+  "plugins": [
+    {
+      "name": "checkoff",
+      "source": "./plugin",
+      "description": "CheckOff tools plus skills to hand you manual steps and to run your templates"
+    }
+  ]
+}

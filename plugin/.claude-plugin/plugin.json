@@ -1,0 +1,16 @@
+{
+  "name": "checkoff",
+  "displayName": "CheckOff",
+  "version": "1.0.0",
+  "description": "Checklists you and your agents share. Hand the user steps only they can do, or run a CheckOff template item by item.",
+  "author": { "name": "CheckOff", "email": "hello@checkoff.ai", "url": "https://checkoff.ai" },
+  "homepage": "https://checkoff.ai/connect",
+  "repository": "https://github.com/regnull/checkoff-claude-plugin",
+  "license": "MIT",
+  "keywords": ["checklist", "handoff", "runbook", "templates", "mcp"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://checkoff.ai/connect",
+  "supportUrl": "https://checkoff.ai/connect",
+  "privacyPolicyUrl": "https://checkoff.ai/privacy-policy",
+  "termsOfServiceUrl": "https://checkoff.ai/terms-of-service"
+}

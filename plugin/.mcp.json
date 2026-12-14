@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "checkoff": {
+      "type": "http",
+      "url": "https://mcp.checkoff.ai/mcp"
+    }
+  }
+}
